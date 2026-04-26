@@ -1,0 +1,5 @@
+# Ignore files
+__pycache__/
+*.pyc
+.venv/
+DS.Store
